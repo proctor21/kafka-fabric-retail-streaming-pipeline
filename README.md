@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project demonstrates an enterprise-grade real-time retail analytics pipeline built using Apache Kafka, PostgreSQL, PySpark, and Microsoft Fabric following Medallion Architecture principles.
+This POC demonstrates an enterprise-grade real-time retail analytics pipeline built using Apache Kafka, PostgreSQL, PySpark, and Microsoft Fabric following Medallion Architecture principles.
 
 The solution was designed to address challenges commonly faced by retail organizations where transactional sales systems generate continuous high-volume events, but business analytics systems struggle with scalability, delayed reporting, and operational database overload.
 
@@ -149,7 +149,7 @@ This improves:
 * PySpark Notebooks
 * Spark Engine
 * Medallion Architecture
-* Lakehouse Files Storage
+
 
 ---
 
